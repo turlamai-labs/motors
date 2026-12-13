@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从电流到转矩——电机控制入门</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0 auto; padding: 2rem 1.25rem 4rem; max-width: 46rem;
+  font: 17px/1.8 -apple-system, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  background: #faf7f0; color: #2b2a26; }
+a { color: #8a5a2a; }
+nav.toc h1 { font-size: 1.5rem; }
+nav.toc .tagline { color: #7a736a; margin: .2rem 0 2rem; }
+nav.toc section h2 { font-size: 1.05rem; color: #8a5a2a; margin: 1.8rem 0 .6rem; }
+nav.toc ol { list-style: none; padding-left: 0; margin: 0; }
+nav.toc li { margin: .45rem 0; }
+nav.toc li a { text-decoration: none; font-weight: 600; }
+nav.toc li span { display: block; color: #7a736a; font-size: .88rem; }
+article h1 { font-size: 1.45rem; margin: 2.5rem 0 .8rem; }
+article h2 { font-size: 1.2rem; margin: 2.2rem 0 .8rem; }
+article h3 { font-size: 1.05rem; margin: 1.6rem 0 .6rem; }
+blockquote { margin: 1rem 0; padding: .6rem 1rem; border-left: 3px solid #c9a06a;
+  background: rgba(201, 160, 106, .08); border-radius: 0 6px 6px 0; }
+code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .9em;
+  background: rgba(120, 110, 90, .14); padding: .1em .35em; border-radius: 4px; }
+pre { padding: 1rem 1.2rem; border-radius: 8px; overflow-x: auto; background: #24211c; }
+pre code { background: none; color: #e8e2d5; padding: 0; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .92rem; }
+th, td { border: 1px solid rgba(120, 110, 90, .35); padding: .45rem .7rem; text-align: left; }
+th { background: rgba(201, 160, 106, .14); }
+p.figure { border: 1px dashed rgba(138, 90, 42, .5); border-radius: 8px;
+  padding: .8rem 1rem; color: #8a5a2a; background: rgba(201, 160, 106, .06); font-size: .9rem; }
+hr { border: none; border-top: 1px solid rgba(120, 110, 90, .3); margin: 3rem 0; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1d1b17; color: #d8d2c4; }
+  a { color: #d9a86a; }
+  nav.toc li span, nav.toc .tagline { color: #97907f; }
+  th, td { border-color: rgba(200, 190, 170, .25); }
+}
+@media print {
+  body { max-width: none; font-size: 11pt; }
+  nav.toc { page-break-after: always; }
+  article { page-break-before: always; }
+  pre, blockquote, p.figure { border: 1pt solid #999; }
+}
+</style>
+</head>
+<body>
+<nav class="toc">
+<h1>从电流到转矩</h1>
+<p class="tagline">电机控制入门:从磁场与电流到 FOC 恒速转镜</p>
+<section><h2>序章</h2><ol><li><a href="#00-prologue">序章 一条会漂移的竖线</a><span>转镜转速恒定——频率计、环路读数一切正常，点云画面却有一条竖线在慢慢漂。查固件、查时间戳都没问题，最后在电机里找到了答案：齿槽转矩的周期性扰动，把「恒速」磨出了纹波。</span></li></ol></section>
+
+
+
+
+
+
+
+
+</nav>
+<main>
+<article id="00-prologue"><h1>序章 一条会漂移的竖线</h1><p class="summary">转镜转速恒定——频率计、环路读数一切正常，点云画面却有一条竖线在慢慢漂。查固件、查时间戳都没问题，最后在电机里找到了答案：齿槽转矩的周期性扰动，把「恒速」磨出了纹波。</p><h2>序章 一条会漂移的竖线</h2>
+<blockquote>转镜转速恒定——频率计、环路读数一切正常，点云画面却有一条竖线在慢慢漂。查固件、查时间戳都没问题，最后在电机里找到了答案：齿槽转矩的周期性扰动，把「恒速」磨出了纹波。</blockquote>
+<p>（本章待写。）</p>
+<ul>
+  <li>悬案场景：雷达点云中一条异常竖线，随时间缓慢漂移。</li>
+  <li>排查路径：时间戳、触发逻辑、固件版本——全部正常；转速显示恒定。</li>
+  <li>真相：齿槽转矩随转角周期性变化，速度环带宽压不住，转速纹波直接调制了扫描角。</li>
+  <li>立论：电机「转起来」容易，「转得听话」需要理解从电流到转矩的整条链路——这就是本书的路。</li>
+</ul></article>
+</main>
+</body>
+</html>
