@@ -185,7 +185,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>从电流到转矩——电机控制入门</title>
+<title>电机控制入门——让无刷电机转得听话</title>
 <style>
 :root { color-scheme: light dark; }
 body { margin: 0 auto; padding: 2rem 1.25rem 4rem; max-width: 46rem;
@@ -230,8 +230,8 @@ hr { border: none; border-top: 1px solid rgba(120, 110, 90, .3); margin: 3rem 0;
 </head>
 <body>
 <nav class="toc">
-<h1>从电流到转矩</h1>
-<p class="tagline">电机控制入门:从磁场与电流到 FOC 恒速转镜</p>
+<h1>电机控制入门</h1>
+<p class="tagline">让无刷电机转得听话:从磁场与电流到 FOC 恒速转镜</p>
 ${toc}
 </nav>
 <main>
